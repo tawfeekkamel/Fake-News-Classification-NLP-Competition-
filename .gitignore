@@ -1,0 +1,7 @@
+# Ignore temporary notebooks
+Untitled5.ipynb
+Untitled5_fixed.ipynb
+
+# Ignore potential checkpoint files
+.ipynb_checkpoints/
+__pycache__/
